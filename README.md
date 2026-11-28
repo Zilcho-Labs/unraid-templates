@@ -12,7 +12,7 @@ Official Unraid Community Applications template repository for [Zilcho Labs](htt
 ## Repository Structure
 
 - `ca_profile.xml` — Repository profile read by Unraid Community Applications.
-- `LICENSE` — MIT License for these template files (individual apps carry their own licenses, such as GPL-3.0-or-later).
+- `LICENSE` — GNU General Public License v3.0 or later (`GPL-3.0-or-later`).
 - `icons/` — Zilcho Labs repository icon.
 - `templates/` — One Docker `<Container version="2">` XML template per app.
 
