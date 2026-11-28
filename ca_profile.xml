@@ -1,6 +1,6 @@
-<?xml version="1.0"?>
+<?xml version="1.0" encoding="utf-8"?>
 <CommunityApplications>
-  <Profile>Zilcho Labs builds self-hosted media tools and apps for Unraid and Docker, including Zilcho Forge Media (video library compression with glowing status folders, hardware acceleration, VMAF quality scoring, and safe review) and Zilcho Subs (local AI subtitle and song lyric generation). Learn more at https://zilcholabs.com</Profile>
+  <Profile>Zilcho Labs builds self-hosted media tools and apps for Unraid and Docker, including Zilcho Forge Media (video library compression with glowing status folders, hardware acceleration, VMAF quality scoring, and safe review) and Zilcho Subs (local AI subtitle and song lyric generation with Vulkan GPU and CPU acceleration). For support, open an issue in the matching app repository under https://github.com/Zilcho-Labs or visit https://zilcholabs.com.</Profile>
   <Icon>https://raw.githubusercontent.com/Zilcho-Labs/unraid-templates/main/icons/zilcho-labs.png</Icon>
   <WebPage>https://zilcholabs.com</WebPage>
 </CommunityApplications>

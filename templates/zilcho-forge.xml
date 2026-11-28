@@ -1,18 +1,24 @@
-<?xml version="1.0"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Container version="2">
   <Name>Zilcho-Forge</Name>
   <Repository>ghcr.io/zilcho-labs/zilcho-forge:latest</Repository>
   <Registry>https://github.com/Zilcho-Labs/zilcho-forge/pkgs/container/zilcho-forge</Registry>
-  <Network>bridge</Network><MyIP></MyIP><Shell>sh</Shell><Privileged>false</Privileged>
+  <Network>bridge</Network>
+  <MyIP/>
+  <Shell>sh</Shell>
+  <Privileged>false</Privileged>
   <Author>Zilcho Labs</Author>
-  <Support>https://github.com/Zilcho-Labs/zilcho-forge</Support>
+  <Support>https://github.com/Zilcho-Labs/zilcho-forge/issues</Support>
   <Project>https://github.com/Zilcho-Labs/zilcho-forge</Project>
+  <ReadMe>https://raw.githubusercontent.com/Zilcho-Labs/zilcho-forge/main/README.md</ReadMe>
   <Overview>Shrink your movie and TV library to save disk space. Zilcho Forge Media scans your library, shows how much space you could save, and converts videos to H.265 (or H.264, or AV1 where your hardware supports it) one folder or file at a time. Your folders glow by status: grey means nothing is converted yet, blue means some files are, green means all of them are, yellow means queued or converting, and red means a problem. Filter folders by name or colour, collapse conversion options to keep your folders front and center, choose speed, quality, audio/subtitle languages, pack subtitles, and even out or boost sound. Built-in sign-in with roles and optional two-step codes protects access. Each new file is checked from start to end and given a VMAF picture quality score before anything is replaced. Your old video moves to a separate waiting folder (outside your media folders), where you can compare original and new pictures with an on-picture slider or side by side, watch 10-second clips, and delete or restore originals in your own time. Also includes Try First samples, Library Health reports, automated Rules, Schedules, media server playback awareness (Jellyfin, Emby, Plex), Sonarr/Radarr integration, notifications, and optional subtitles from Zilcho Subs. Hardware encoding through Intel QuickSync, VAAPI, or NVIDIA NVENC is used when available; otherwise it falls back to the CPU. Licensed under GNU GPL v3 or later. IMPORTANT: Always map the waiting folder to a real folder on your server (the Waiting to Delete folder path below), otherwise old videos are lost when the container is recreated. Forge uses all processor cores by default. To limit it, switch on Advanced View and use CPU Pinning, or add for example --cpus=3 to Extra Parameters. The default memory limit is 6 GB (--memory).</Overview>
   <Category>MediaApp:Video Tools:</Category>
   <WebUI>http://[IP]:[PORT:8787]/</WebUI>
   <Icon>https://raw.githubusercontent.com/Zilcho-Labs/zilcho-forge/main/unraid/icon.png</Icon>
-  <ExtraSearchTerms>convert transcode hevc h265 av1 shrink compress vaapi jellyfin plex</ExtraSearchTerms>
+  <ExtraSearchTerms>convert transcode hevc h265 av1 shrink compress vaapi quicksync nvenc jellyfin emby plex</ExtraSearchTerms>
   <Requires>An Intel or AMD graphics chip (optional) for faster hardware encoding; otherwise the CPU is used, which is slower. Needs a fast drive for work-in-progress files (the Temp folder).</Requires>
+  <Date>2026-11-28</Date>
+  <License>GPL-3.0-or-later</License>
   <TemplateURL>https://raw.githubusercontent.com/Zilcho-Labs/unraid-templates/main/templates/zilcho-forge.xml</TemplateURL>
   <ExtraParams>--memory=6g</ExtraParams>
   <Config Name="Web UI Port" Target="8787" Default="8787" Mode="tcp" Description="Choose an unused host port" Type="Port" Display="always" Required="true" Mask="false">8787</Config>
