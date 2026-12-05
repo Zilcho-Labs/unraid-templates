@@ -17,7 +17,7 @@
   <Icon>https://raw.githubusercontent.com/Zilcho-Labs/zilcho-subs/main/zilcho_subs/static/branding/app-logo.png</Icon>
   <ExtraSearchTerms>subtitles captions srt lyrics lrc karaoke whisper transcription translation jellyfin emby plex gpu vulkan</ExtraSearchTerms>
   <Requires>A Linux x86-64 server. The container may use every processor thread (choose how many jobs use under Settings) and up to 6 GB of memory; larger speech models need more memory. Add /dev/dri below if you have Intel or AMD graphics to unlock Graphics + Processor acceleration. Models download into App Data (from about 75 MB for tiny to about 3 GB for large-v3).</Requires>
-  <Date>2026-11-28</Date>
+  <Date>2026-12-05</Date>
   <License>GPL-3.0-or-later</License>
   <TemplateURL>https://raw.githubusercontent.com/Zilcho-Labs/unraid-templates/main/templates/zilcho-subs.xml</TemplateURL>
   <ExtraParams>--init --memory=6g --security-opt=no-new-privileges</ExtraParams>
